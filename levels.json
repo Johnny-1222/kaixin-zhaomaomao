@@ -1,0 +1,5122 @@
+[
+  {
+    "levelNo": 1,
+    "size": 5,
+    "highestTechnique": 2,
+    "highestTechniqueName": "唯一空位",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第1行第2列",
+    "firstBreakthroughReason": "颜色区域 0 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第1行第2列",
+    "firstChickReason": "颜色区域 0 只占 1 格",
+    "colorRegions": [
+      [
+        3,
+        0,
+        4,
+        3,
+        1
+      ],
+      [
+        3,
+        4,
+        1,
+        1,
+        3
+      ],
+      [
+        2,
+        2,
+        3,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        3,
+        3,
+        1
+      ],
+      [
+        3,
+        4,
+        2,
+        1,
+        4
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 2,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 5,
+        "region": 4
+      }
+    ]
+  },
+  {
+    "levelNo": 2,
+    "size": 5,
+    "highestTechnique": 2,
+    "highestTechniqueName": "唯一空位",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第3行第4列",
+    "firstBreakthroughReason": "颜色区域 2 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第3行第4列",
+    "firstChickReason": "颜色区域 2 只占 1 格",
+    "colorRegions": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        1,
+        0,
+        0,
+        4
+      ],
+      [
+        4,
+        1,
+        3,
+        2,
+        1
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      [
+        3,
+        0,
+        4,
+        3,
+        3
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 5,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 4,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 3,
+        "region": 4
+      }
+    ]
+  },
+  {
+    "levelNo": 3,
+    "size": 5,
+    "highestTechnique": 2,
+    "highestTechniqueName": "唯一空位",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第3行第2列",
+    "firstBreakthroughReason": "颜色区域 2 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第3行第2列",
+    "firstChickReason": "颜色区域 2 只占 1 格",
+    "colorRegions": [
+      [
+        1,
+        4,
+        0,
+        1,
+        1
+      ],
+      [
+        3,
+        4,
+        3,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        3,
+        4,
+        3
+      ],
+      [
+        0,
+        3,
+        4,
+        3,
+        3
+      ],
+      [
+        4,
+        0,
+        1,
+        0,
+        1
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 3,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 4,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "region": 4
+      }
+    ]
+  },
+  {
+    "levelNo": 4,
+    "size": 5,
+    "highestTechnique": 2,
+    "highestTechniqueName": "唯一空位",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第1行第4列",
+    "firstBreakthroughReason": "颜色区域 0 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第1行第4列",
+    "firstChickReason": "颜色区域 0 只占 1 格",
+    "colorRegions": [
+      [
+        2,
+        3,
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        4,
+        4,
+        3,
+        4,
+        2
+      ],
+      [
+        3,
+        4,
+        3,
+        3,
+        3
+      ],
+      [
+        2,
+        4,
+        4,
+        3,
+        3
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 4,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 5,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 3,
+        "region": 4
+      }
+    ]
+  },
+  {
+    "levelNo": 5,
+    "size": 5,
+    "highestTechnique": 2,
+    "highestTechniqueName": "唯一空位",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第4行第2列",
+    "firstBreakthroughReason": "颜色区域 3 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第4行第2列",
+    "firstChickReason": "颜色区域 3 只占 1 格",
+    "colorRegions": [
+      [
+        0,
+        4,
+        1,
+        2,
+        4
+      ],
+      [
+        2,
+        2,
+        1,
+        4,
+        1
+      ],
+      [
+        4,
+        0,
+        2,
+        1,
+        2
+      ],
+      [
+        4,
+        3,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        4,
+        1,
+        4,
+        1
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 1,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 5,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 4,
+        "region": 4
+      }
+    ]
+  },
+  {
+    "levelNo": 6,
+    "size": 5,
+    "highestTechnique": 2,
+    "highestTechniqueName": "唯一空位",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第4行第2列",
+    "firstBreakthroughReason": "颜色区域 3 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第4行第2列",
+    "firstChickReason": "颜色区域 3 只占 1 格",
+    "colorRegions": [
+      [
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        1,
+        4,
+        4,
+        2,
+        2
+      ],
+      [
+        0,
+        0,
+        1,
+        2,
+        2
+      ],
+      [
+        4,
+        3,
+        1,
+        4,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 3,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 5,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 4,
+        "region": 4
+      }
+    ]
+  },
+  {
+    "levelNo": 7,
+    "size": 5,
+    "highestTechnique": 2,
+    "highestTechniqueName": "唯一空位",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第4行第5列",
+    "firstBreakthroughReason": "颜色区域 3 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第4行第5列",
+    "firstChickReason": "颜色区域 3 只占 1 格",
+    "colorRegions": [
+      [
+        4,
+        4,
+        1,
+        0,
+        4
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        4,
+        1,
+        2,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        0,
+        2,
+        3
+      ],
+      [
+        1,
+        4,
+        4,
+        4,
+        1
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 4,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 5,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "region": 4
+      }
+    ]
+  },
+  {
+    "levelNo": 8,
+    "size": 5,
+    "highestTechnique": 2,
+    "highestTechniqueName": "唯一空位",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第4行第5列",
+    "firstBreakthroughReason": "颜色区域 3 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第4行第5列",
+    "firstChickReason": "颜色区域 3 只占 1 格",
+    "colorRegions": [
+      [
+        1,
+        4,
+        4,
+        0,
+        1
+      ],
+      [
+        1,
+        4,
+        1,
+        2,
+        2
+      ],
+      [
+        4,
+        2,
+        2,
+        1,
+        4
+      ],
+      [
+        4,
+        2,
+        0,
+        1,
+        3
+      ],
+      [
+        4,
+        4,
+        2,
+        2,
+        2
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 4,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 5,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "region": 4
+      }
+    ]
+  },
+  {
+    "levelNo": 9,
+    "size": 5,
+    "highestTechnique": 2,
+    "highestTechniqueName": "唯一空位",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第3行第2列",
+    "firstBreakthroughReason": "颜色区域 2 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第3行第2列",
+    "firstChickReason": "颜色区域 2 只占 1 格",
+    "colorRegions": [
+      [
+        0,
+        0,
+        3,
+        1,
+        3
+      ],
+      [
+        4,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        2,
+        4,
+        4,
+        4
+      ],
+      [
+        0,
+        1,
+        3,
+        3,
+        3
+      ],
+      [
+        3,
+        3,
+        4,
+        1,
+        0
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 1,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 5,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 3,
+        "region": 4
+      }
+    ]
+  },
+  {
+    "levelNo": 10,
+    "size": 5,
+    "highestTechnique": 2,
+    "highestTechniqueName": "唯一空位",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第1行第3列",
+    "firstBreakthroughReason": "颜色区域 0 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第1行第3列",
+    "firstChickReason": "颜色区域 0 只占 1 格",
+    "colorRegions": [
+      [
+        4,
+        3,
+        0,
+        3,
+        4
+      ],
+      [
+        1,
+        4,
+        4,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        3,
+        1,
+        2
+      ],
+      [
+        2,
+        3,
+        1,
+        3,
+        3
+      ],
+      [
+        4,
+        1,
+        1,
+        2,
+        1
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 3,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 4,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "region": 4
+      }
+    ]
+  },
+  {
+    "levelNo": 11,
+    "size": 6,
+    "highestTechnique": 4,
+    "highestTechniqueName": "同行同列排除",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第5行第2列",
+    "firstBreakthroughReason": "颜色区域 4 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第5行第2列",
+    "firstChickReason": "颜色区域 4 只占 1 格",
+    "colorRegions": [
+      [
+        2,
+        1,
+        2,
+        0,
+        1,
+        2
+      ],
+      [
+        1,
+        0,
+        1,
+        2,
+        1,
+        3
+      ],
+      [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      [
+        2,
+        0,
+        5,
+        5,
+        3,
+        2
+      ],
+      [
+        5,
+        4,
+        3,
+        0,
+        5,
+        0
+      ],
+      [
+        3,
+        1,
+        2,
+        1,
+        2,
+        5
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 4,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 5,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 6,
+        "region": 5
+      }
+    ]
+  },
+  {
+    "levelNo": 12,
+    "size": 6,
+    "highestTechnique": 4,
+    "highestTechniqueName": "同行同列排除",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第1行第4列",
+    "firstBreakthroughReason": "颜色区域 0 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第1行第4列",
+    "firstChickReason": "颜色区域 0 只占 1 格",
+    "colorRegions": [
+      [
+        4,
+        5,
+        4,
+        0,
+        2,
+        4
+      ],
+      [
+        1,
+        5,
+        5,
+        2,
+        4,
+        3
+      ],
+      [
+        5,
+        1,
+        2,
+        4,
+        1,
+        3
+      ],
+      [
+        3,
+        1,
+        2,
+        5,
+        1,
+        3
+      ],
+      [
+        3,
+        4,
+        1,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        2,
+        5,
+        4,
+        5,
+        3
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 4,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 6,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "region": 5
+      }
+    ]
+  },
+  {
+    "levelNo": 13,
+    "size": 6,
+    "highestTechnique": 4,
+    "highestTechniqueName": "同行同列排除",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第5行第4列",
+    "firstBreakthroughReason": "颜色区域 4 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第5行第4列",
+    "firstChickReason": "颜色区域 4 只占 1 格",
+    "colorRegions": [
+      [
+        3,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        5,
+        3,
+        2,
+        2,
+        5
+      ],
+      [
+        5,
+        3,
+        2,
+        2,
+        2,
+        1
+      ],
+      [
+        5,
+        1,
+        3,
+        4,
+        0,
+        3
+      ],
+      [
+        5,
+        1,
+        0,
+        0,
+        1,
+        3
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 6,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 3,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 5,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 4,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "region": 5
+      }
+    ]
+  },
+  {
+    "levelNo": 14,
+    "size": 6,
+    "highestTechnique": 4,
+    "highestTechniqueName": "同行同列排除",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第5行第4列",
+    "firstBreakthroughReason": "颜色区域 4 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第5行第4列",
+    "firstChickReason": "颜色区域 4 只占 1 格",
+    "colorRegions": [
+      [
+        3,
+        0,
+        3,
+        2,
+        2,
+        0
+      ],
+      [
+        2,
+        3,
+        5,
+        1,
+        1,
+        0
+      ],
+      [
+        3,
+        2,
+        2,
+        5,
+        3,
+        3
+      ],
+      [
+        0,
+        2,
+        2,
+        5,
+        0,
+        3
+      ],
+      [
+        0,
+        3,
+        3,
+        4,
+        0,
+        1
+      ],
+      [
+        5,
+        0,
+        5,
+        1,
+        3,
+        2
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 2,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 6,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 4,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "region": 5
+      }
+    ]
+  },
+  {
+    "levelNo": 15,
+    "size": 6,
+    "highestTechnique": 4,
+    "highestTechniqueName": "同行同列排除",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第3行第4列",
+    "firstBreakthroughReason": "颜色区域 2 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第3行第4列",
+    "firstChickReason": "颜色区域 2 只占 1 格",
+    "colorRegions": [
+      [
+        1,
+        0,
+        5,
+        5,
+        0,
+        3
+      ],
+      [
+        3,
+        1,
+        3,
+        5,
+        3,
+        1
+      ],
+      [
+        0,
+        4,
+        4,
+        2,
+        1,
+        4
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        3,
+        1,
+        3,
+        0,
+        4,
+        3
+      ],
+      [
+        1,
+        3,
+        5,
+        5,
+        1,
+        5
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 2,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 4,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 5,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 3,
+        "region": 5
+      }
+    ]
+  },
+  {
+    "levelNo": 16,
+    "size": 6,
+    "highestTechnique": 5,
+    "highestTechniqueName": "整行整列同色反推",
+    "firstBreakthroughTechnique": 5,
+    "firstBreakthroughTechniqueName": "整行整列同色反推",
+    "firstBreakthroughAction": "排除 第1行第2列、第2行第2列、第2行第3列、第2行第5列、第3行第2列、第4行第3列、第5行第2列、第6行第2列",
+    "firstBreakthroughReason": "第6列整列都是颜色 4，该颜色的棋子必须在这一列",
+    "firstChickTechnique": 2,
+    "firstChickTechniqueName": "唯一空位",
+    "firstChickAction": "填入 第4行第2列",
+    "firstChickReason": "第2列只剩 1 个可放格",
+    "colorRegions": [
+      [
+        2,
+        4,
+        0,
+        0,
+        0,
+        4
+      ],
+      [
+        1,
+        4,
+        4,
+        3,
+        4,
+        4
+      ],
+      [
+        3,
+        4,
+        3,
+        0,
+        2,
+        4
+      ],
+      [
+        3,
+        3,
+        4,
+        3,
+        5,
+        4
+      ],
+      [
+        0,
+        4,
+        1,
+        1,
+        0,
+        4
+      ],
+      [
+        3,
+        4,
+        5,
+        1,
+        0,
+        4
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 4,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 5,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 6,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 3,
+        "region": 5
+      }
+    ]
+  },
+  {
+    "levelNo": 17,
+    "size": 6,
+    "highestTechnique": 5,
+    "highestTechniqueName": "整行整列同色反推",
+    "firstBreakthroughTechnique": 5,
+    "firstBreakthroughTechniqueName": "整行整列同色反推",
+    "firstBreakthroughAction": "排除 第1行第1列、第1行第3列、第1行第4列、第1行第5列、第1行第6列、第2行第1列、第2行第4列、第3行第2列、第3行第4列",
+    "firstBreakthroughReason": "第5行整行都是颜色 4，该颜色的棋子必须在这一行",
+    "firstChickTechnique": 2,
+    "firstChickTechniqueName": "唯一空位",
+    "firstChickAction": "填入 第1行第2列",
+    "firstChickReason": "第1行只剩 1 个可放格",
+    "colorRegions": [
+      [
+        4,
+        0,
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        2,
+        2,
+        4,
+        1,
+        5
+      ],
+      [
+        1,
+        4,
+        2,
+        4,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        2,
+        0,
+        3,
+        3
+      ],
+      [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        5,
+        5,
+        5,
+        0,
+        2,
+        5
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 2,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 6,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 4,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "region": 5
+      }
+    ]
+  },
+  {
+    "levelNo": 18,
+    "size": 6,
+    "highestTechnique": 5,
+    "highestTechniqueName": "整行整列同色反推",
+    "firstBreakthroughTechnique": 5,
+    "firstBreakthroughTechniqueName": "整行整列同色反推",
+    "firstBreakthroughAction": "排除 第1行第3列、第1行第4列、第2行第3列、第2行第6列、第5行第5列、第6行第1列、第6行第3列、第6行第4列、第6行第5列、第6行第6列",
+    "firstBreakthroughReason": "第4行整行都是颜色 3，该颜色的棋子必须在这一行",
+    "firstChickTechnique": 2,
+    "firstChickTechniqueName": "唯一空位",
+    "firstChickAction": "填入 第6行第2列",
+    "firstChickReason": "第6行只剩 1 个可放格",
+    "colorRegions": [
+      [
+        0,
+        0,
+        3,
+        3,
+        0,
+        4
+      ],
+      [
+        4,
+        0,
+        3,
+        1,
+        1,
+        3
+      ],
+      [
+        0,
+        2,
+        2,
+        0,
+        1,
+        1
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        5,
+        2,
+        4,
+        4,
+        3,
+        1
+      ],
+      [
+        3,
+        5,
+        3,
+        3,
+        3,
+        3
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 1,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 6,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 4,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "region": 5
+      }
+    ]
+  },
+  {
+    "levelNo": 19,
+    "size": 6,
+    "highestTechnique": 5,
+    "highestTechniqueName": "整行整列同色反推",
+    "firstBreakthroughTechnique": 5,
+    "firstBreakthroughTechniqueName": "整行整列同色反推",
+    "firstBreakthroughAction": "排除 第1行第1列、第1行第6列、第2行第3列、第2行第6列、第3行第2列、第3行第6列、第4行第2列、第5行第1列、第5行第3列、第5行第6列、第6行第6列",
+    "firstBreakthroughReason": "第5列整列都是颜色 1，该颜色的棋子必须在这一列",
+    "firstChickTechnique": 2,
+    "firstChickTechniqueName": "唯一空位",
+    "firstChickAction": "填入 第4行第6列",
+    "firstChickReason": "第6列只剩 1 个可放格",
+    "colorRegions": [
+      [
+        1,
+        0,
+        4,
+        0,
+        1,
+        1
+      ],
+      [
+        3,
+        2,
+        1,
+        5,
+        1,
+        1
+      ],
+      [
+        3,
+        1,
+        2,
+        0,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        2,
+        3,
+        1,
+        3
+      ],
+      [
+        1,
+        3,
+        1,
+        4,
+        1,
+        1
+      ],
+      [
+        5,
+        0,
+        2,
+        0,
+        1,
+        1
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 2,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 6,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 4,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "region": 5
+      }
+    ]
+  },
+  {
+    "levelNo": 20,
+    "size": 6,
+    "highestTechnique": 5,
+    "highestTechniqueName": "整行整列同色反推",
+    "firstBreakthroughTechnique": 5,
+    "firstBreakthroughTechniqueName": "整行整列同色反推",
+    "firstBreakthroughAction": "排除 第2行第1列、第3行第3列、第3行第5列、第4行第1列、第5行第4列、第5行第5列、第5行第6列、第6行第1列、第6行第2列、第6行第3列、第6行第4列、第6行第6列",
+    "firstBreakthroughReason": "第1行整行都是颜色 0，该颜色的棋子必须在这一行",
+    "firstChickTechnique": 2,
+    "firstChickTechniqueName": "唯一空位",
+    "firstChickAction": "填入 第6行第5列",
+    "firstChickReason": "第6行只剩 1 个可放格",
+    "colorRegions": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        5,
+        2,
+        3,
+        2
+      ],
+      [
+        1,
+        1,
+        0,
+        2,
+        0,
+        2
+      ],
+      [
+        0,
+        2,
+        3,
+        1,
+        4,
+        2
+      ],
+      [
+        4,
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        5,
+        0
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 4,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 6,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "region": 5
+      }
+    ]
+  },
+  {
+    "levelNo": 21,
+    "size": 6,
+    "highestTechnique": 5,
+    "highestTechniqueName": "整行整列同色反推",
+    "firstBreakthroughTechnique": 5,
+    "firstBreakthroughTechniqueName": "整行整列同色反推",
+    "firstBreakthroughAction": "排除 第1行第4列、第1行第6列、第2行第6列、第3行第6列、第4行第5列、第5行第6列、第6行第2列、第6行第6列",
+    "firstBreakthroughReason": "第1列整列都是颜色 1，该颜色的棋子必须在这一列",
+    "firstChickTechnique": 2,
+    "firstChickTechniqueName": "唯一空位",
+    "firstChickAction": "填入 第4行第6列",
+    "firstChickReason": "第6列只剩 1 个可放格",
+    "colorRegions": [
+      [
+        1,
+        4,
+        0,
+        1,
+        3,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        5,
+        3,
+        1
+      ],
+      [
+        1,
+        5,
+        4,
+        2,
+        5,
+        1
+      ],
+      [
+        1,
+        2,
+        3,
+        0,
+        1,
+        3
+      ],
+      [
+        1,
+        4,
+        3,
+        2,
+        2,
+        1
+      ],
+      [
+        1,
+        1,
+        5,
+        3,
+        5,
+        1
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 3,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 4,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 6,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "region": 5
+      }
+    ]
+  },
+  {
+    "levelNo": 22,
+    "size": 6,
+    "highestTechnique": 5,
+    "highestTechniqueName": "整行整列同色反推",
+    "firstBreakthroughTechnique": 5,
+    "firstBreakthroughTechniqueName": "整行整列同色反推",
+    "firstBreakthroughAction": "排除 第2行第5列、第3行第1列、第3行第3列、第3行第4列、第3行第5列、第3行第6列、第6行第1列、第6行第3列",
+    "firstBreakthroughReason": "第5行整行都是颜色 4，该颜色的棋子必须在这一行",
+    "firstChickTechnique": 2,
+    "firstChickTechniqueName": "唯一空位",
+    "firstChickAction": "填入 第3行第2列",
+    "firstChickReason": "第3行只剩 1 个可放格",
+    "colorRegions": [
+      [
+        2,
+        1,
+        0,
+        5,
+        3,
+        5
+      ],
+      [
+        3,
+        5,
+        1,
+        1,
+        4,
+        1
+      ],
+      [
+        4,
+        2,
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        0,
+        5,
+        2,
+        3,
+        3,
+        2
+      ],
+      [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        4,
+        0,
+        4,
+        1,
+        5,
+        0
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 3,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 4,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "region": 5
+      }
+    ]
+  },
+  {
+    "levelNo": 23,
+    "size": 6,
+    "highestTechnique": 5,
+    "highestTechniqueName": "整行整列同色反推",
+    "firstBreakthroughTechnique": 5,
+    "firstBreakthroughTechniqueName": "整行整列同色反推",
+    "firstBreakthroughAction": "排除 第2行第2列、第2行第4列、第3行第4列、第4行第2列、第4行第4列、第5行第1列、第5行第4列、第6行第4列",
+    "firstBreakthroughReason": "第5列整列都是颜色 4，该颜色的棋子必须在这一列",
+    "firstChickTechnique": 2,
+    "firstChickTechniqueName": "唯一空位",
+    "firstChickAction": "填入 第1行第4列",
+    "firstChickReason": "第4列只剩 1 个可放格",
+    "colorRegions": [
+      [
+        2,
+        5,
+        5,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        4,
+        1,
+        4,
+        4,
+        1
+      ],
+      [
+        2,
+        2,
+        0,
+        4,
+        4,
+        2
+      ],
+      [
+        3,
+        4,
+        3,
+        4,
+        4,
+        1
+      ],
+      [
+        4,
+        1,
+        2,
+        4,
+        4,
+        2
+      ],
+      [
+        3,
+        5,
+        0,
+        4,
+        4,
+        5
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 4,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 5,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "region": 5
+      }
+    ]
+  },
+  {
+    "levelNo": 24,
+    "size": 6,
+    "highestTechnique": 5,
+    "highestTechniqueName": "整行整列同色反推",
+    "firstBreakthroughTechnique": 5,
+    "firstBreakthroughTechniqueName": "整行整列同色反推",
+    "firstBreakthroughAction": "排除 第1行第1列、第1行第2列、第1行第5列、第2行第1列、第2行第6列、第3行第1列、第3行第2列、第4行第2列、第5行第2列、第5行第6列、第6行第2列",
+    "firstBreakthroughReason": "第4列整列都是颜色 0，该颜色的棋子必须在这一列",
+    "firstChickTechnique": 2,
+    "firstChickTechniqueName": "唯一空位",
+    "firstChickAction": "填入 第2行第2列",
+    "firstChickReason": "第2列只剩 1 个可放格",
+    "colorRegions": [
+      [
+        0,
+        0,
+        5,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        4,
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        4,
+        0,
+        2,
+        2
+      ],
+      [
+        2,
+        0,
+        3,
+        0,
+        2,
+        3
+      ],
+      [
+        4,
+        0,
+        2,
+        0,
+        4,
+        0
+      ],
+      [
+        3,
+        0,
+        4,
+        0,
+        5,
+        3
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 4,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 6,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "region": 5
+      }
+    ]
+  },
+  {
+    "levelNo": 25,
+    "size": 6,
+    "highestTechnique": 5,
+    "highestTechniqueName": "整行整列同色反推",
+    "firstBreakthroughTechnique": 5,
+    "firstBreakthroughTechniqueName": "整行整列同色反推",
+    "firstBreakthroughAction": "排除 第2行第4列、第3行第1列、第3行第4列、第4行第2列、第4行第4列、第5行第1列、第5行第4列、第6行第4列",
+    "firstBreakthroughReason": "第5列整列都是颜色 4，该颜色的棋子必须在这一列",
+    "firstChickTechnique": 2,
+    "firstChickTechniqueName": "唯一空位",
+    "firstChickAction": "填入 第1行第4列",
+    "firstChickReason": "第4列只剩 1 个可放格",
+    "colorRegions": [
+      [
+        2,
+        3,
+        3,
+        0,
+        4,
+        1
+      ],
+      [
+        0,
+        0,
+        1,
+        4,
+        4,
+        1
+      ],
+      [
+        4,
+        1,
+        2,
+        4,
+        4,
+        2
+      ],
+      [
+        3,
+        4,
+        2,
+        4,
+        4,
+        2
+      ],
+      [
+        4,
+        2,
+        5,
+        4,
+        4,
+        0
+      ],
+      [
+        3,
+        5,
+        5,
+        4,
+        4,
+        0
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 4,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 5,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "region": 5
+      }
+    ]
+  },
+  {
+    "levelNo": 26,
+    "size": 7,
+    "highestTechnique": 6,
+    "highestTechniqueName": "区域夹逼",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第2行第5列",
+    "firstBreakthroughReason": "颜色区域 1 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第2行第5列",
+    "firstChickReason": "颜色区域 1 只占 1 格",
+    "colorRegions": [
+      [
+        3,
+        4,
+        0,
+        2,
+        2,
+        5,
+        6
+      ],
+      [
+        5,
+        0,
+        6,
+        0,
+        1,
+        5,
+        0
+      ],
+      [
+        0,
+        2,
+        4,
+        4,
+        3,
+        4,
+        2
+      ],
+      [
+        3,
+        4,
+        4,
+        6,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        0,
+        2,
+        2,
+        3,
+        4,
+        4
+      ],
+      [
+        3,
+        5,
+        3,
+        6,
+        0,
+        0,
+        2
+      ],
+      [
+        6,
+        2,
+        3,
+        6,
+        2,
+        4,
+        4
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 3,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 6,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 27,
+    "size": 7,
+    "highestTechnique": 6,
+    "highestTechniqueName": "区域夹逼",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第3行第4列",
+    "firstBreakthroughReason": "颜色区域 2 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第3行第4列",
+    "firstChickReason": "颜色区域 2 只占 1 格",
+    "colorRegions": [
+      [
+        3,
+        0,
+        5,
+        0,
+        4,
+        4,
+        5
+      ],
+      [
+        4,
+        5,
+        0,
+        3,
+        5,
+        1,
+        6
+      ],
+      [
+        0,
+        3,
+        5,
+        2,
+        0,
+        1,
+        6
+      ],
+      [
+        4,
+        6,
+        1,
+        3,
+        4,
+        5,
+        3
+      ],
+      [
+        3,
+        1,
+        4,
+        6,
+        3,
+        6,
+        4
+      ],
+      [
+        5,
+        4,
+        4,
+        5,
+        6,
+        1,
+        3
+      ],
+      [
+        3,
+        5,
+        6,
+        0,
+        6,
+        5,
+        3
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 2,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 4,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 7,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 3,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 28,
+    "size": 7,
+    "highestTechnique": 6,
+    "highestTechniqueName": "区域夹逼",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第5行第5列",
+    "firstBreakthroughReason": "颜色区域 4 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第5行第5列",
+    "firstChickReason": "颜色区域 4 只占 1 格",
+    "colorRegions": [
+      [
+        0,
+        3,
+        6,
+        0,
+        3,
+        1,
+        0
+      ],
+      [
+        1,
+        5,
+        2,
+        2,
+        1,
+        1,
+        1
+      ],
+      [
+        3,
+        2,
+        5,
+        1,
+        5,
+        2,
+        5
+      ],
+      [
+        5,
+        5,
+        3,
+        2,
+        6,
+        6,
+        3
+      ],
+      [
+        1,
+        0,
+        1,
+        1,
+        4,
+        0,
+        5
+      ],
+      [
+        2,
+        2,
+        5,
+        1,
+        3,
+        1,
+        5
+      ],
+      [
+        1,
+        6,
+        2,
+        2,
+        2,
+        2,
+        1
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 4,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 6,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 5,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 2,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 29,
+    "size": 7,
+    "highestTechnique": 6,
+    "highestTechniqueName": "区域夹逼",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第1行第4列",
+    "firstBreakthroughReason": "颜色区域 0 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第1行第4列",
+    "firstChickReason": "颜色区域 0 只占 1 格",
+    "colorRegions": [
+      [
+        2,
+        5,
+        5,
+        0,
+        1,
+        5,
+        3
+      ],
+      [
+        4,
+        4,
+        4,
+        5,
+        2,
+        1,
+        3
+      ],
+      [
+        2,
+        1,
+        3,
+        5,
+        6,
+        2,
+        6
+      ],
+      [
+        1,
+        4,
+        1,
+        5,
+        3,
+        4,
+        3
+      ],
+      [
+        4,
+        4,
+        3,
+        3,
+        1,
+        2,
+        4
+      ],
+      [
+        3,
+        2,
+        4,
+        4,
+        2,
+        1,
+        5
+      ],
+      [
+        3,
+        4,
+        6,
+        3,
+        1,
+        6,
+        3
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 4,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 5,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 2,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 30,
+    "size": 7,
+    "highestTechnique": 6,
+    "highestTechniqueName": "区域夹逼",
+    "firstBreakthroughTechnique": 6,
+    "firstBreakthroughTechniqueName": "区域夹逼",
+    "firstBreakthroughAction": "排除 第6行第7列",
+    "firstBreakthroughReason": "颜色 4 的候选格都在第7列，该列其他颜色可排除",
+    "firstChickTechnique": 2,
+    "firstChickTechniqueName": "唯一空位",
+    "firstChickAction": "填入 第6行第2列",
+    "firstChickReason": "颜色区域 5 只剩 1 个可放格",
+    "colorRegions": [
+      [
+        0,
+        3,
+        6,
+        3,
+        0,
+        3,
+        4
+      ],
+      [
+        1,
+        6,
+        3,
+        2,
+        3,
+        0,
+        4
+      ],
+      [
+        0,
+        6,
+        6,
+        0,
+        3,
+        2,
+        4
+      ],
+      [
+        0,
+        0,
+        3,
+        6,
+        3,
+        0,
+        4
+      ],
+      [
+        3,
+        3,
+        6,
+        6,
+        6,
+        6,
+        4
+      ],
+      [
+        3,
+        5,
+        0,
+        2,
+        1,
+        6,
+        5
+      ],
+      [
+        3,
+        0,
+        1,
+        6,
+        3,
+        0,
+        4
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 5,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 6,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 4,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 31,
+    "size": 7,
+    "highestTechnique": 6,
+    "highestTechniqueName": "区域夹逼",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第3行第1列",
+    "firstBreakthroughReason": "颜色区域 2 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第3行第1列",
+    "firstChickReason": "颜色区域 2 只占 1 格",
+    "colorRegions": [
+      [
+        6,
+        0,
+        4,
+        1,
+        5,
+        4,
+        5
+      ],
+      [
+        3,
+        0,
+        5,
+        3,
+        4,
+        4,
+        1
+      ],
+      [
+        2,
+        1,
+        6,
+        0,
+        5,
+        4,
+        6
+      ],
+      [
+        5,
+        4,
+        5,
+        3,
+        0,
+        5,
+        0
+      ],
+      [
+        5,
+        5,
+        5,
+        6,
+        1,
+        4,
+        5
+      ],
+      [
+        0,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4
+      ],
+      [
+        0,
+        1,
+        4,
+        5,
+        6,
+        5,
+        0
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 2,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 7,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 4,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 6,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 3,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 32,
+    "size": 7,
+    "highestTechnique": 6,
+    "highestTechniqueName": "区域夹逼",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第4行第2列",
+    "firstBreakthroughReason": "颜色区域 3 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第4行第2列",
+    "firstChickReason": "颜色区域 3 只占 1 格",
+    "colorRegions": [
+      [
+        0,
+        6,
+        2,
+        2,
+        0,
+        2,
+        6
+      ],
+      [
+        5,
+        1,
+        5,
+        6,
+        2,
+        1,
+        6
+      ],
+      [
+        4,
+        6,
+        4,
+        2,
+        4,
+        2,
+        5
+      ],
+      [
+        1,
+        3,
+        0,
+        5,
+        2,
+        6,
+        1
+      ],
+      [
+        5,
+        1,
+        5,
+        4,
+        6,
+        0,
+        4
+      ],
+      [
+        0,
+        6,
+        5,
+        4,
+        5,
+        4,
+        4
+      ],
+      [
+        6,
+        2,
+        6,
+        0,
+        0,
+        6,
+        6
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 1,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 4,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 33,
+    "size": 7,
+    "highestTechnique": 6,
+    "highestTechniqueName": "区域夹逼",
+    "firstBreakthroughTechnique": 6,
+    "firstBreakthroughTechniqueName": "区域夹逼",
+    "firstBreakthroughAction": "排除 第1行第1列、第1行第2列、第1行第3列、第1行第6列、第1行第7列",
+    "firstBreakthroughReason": "颜色 0 的候选格都在第1行，该行其他颜色可排除",
+    "firstChickTechnique": 2,
+    "firstChickTechniqueName": "唯一空位",
+    "firstChickAction": "填入 第3行第5列",
+    "firstChickReason": "颜色区域 2 只剩 1 个可放格",
+    "colorRegions": [
+      [
+        5,
+        3,
+        6,
+        0,
+        0,
+        3,
+        1
+      ],
+      [
+        6,
+        6,
+        1,
+        6,
+        4,
+        3,
+        1
+      ],
+      [
+        3,
+        4,
+        1,
+        4,
+        2,
+        6,
+        3
+      ],
+      [
+        4,
+        3,
+        4,
+        3,
+        1,
+        3,
+        1
+      ],
+      [
+        6,
+        6,
+        1,
+        4,
+        6,
+        4,
+        6
+      ],
+      [
+        5,
+        6,
+        6,
+        5,
+        6,
+        3,
+        2
+      ],
+      [
+        6,
+        3,
+        6,
+        6,
+        3,
+        4,
+        1
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 4,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 7,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 5,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 6,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 34,
+    "size": 7,
+    "highestTechnique": 6,
+    "highestTechniqueName": "区域夹逼",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第3行第6列",
+    "firstBreakthroughReason": "颜色区域 2 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第3行第6列",
+    "firstChickReason": "颜色区域 2 只占 1 格",
+    "colorRegions": [
+      [
+        4,
+        6,
+        6,
+        0,
+        1,
+        1,
+        6
+      ],
+      [
+        4,
+        1,
+        1,
+        4,
+        3,
+        1,
+        6
+      ],
+      [
+        5,
+        4,
+        3,
+        0,
+        0,
+        2,
+        6
+      ],
+      [
+        6,
+        6,
+        3,
+        4,
+        1,
+        5,
+        3
+      ],
+      [
+        6,
+        4,
+        4,
+        0,
+        3,
+        4,
+        4
+      ],
+      [
+        5,
+        4,
+        0,
+        1,
+        6,
+        1,
+        3
+      ],
+      [
+        4,
+        1,
+        1,
+        6,
+        6,
+        0,
+        6
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 4,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 6,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 1,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 35,
+    "size": 7,
+    "highestTechnique": 6,
+    "highestTechniqueName": "区域夹逼",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第5行第3列",
+    "firstBreakthroughReason": "颜色区域 4 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第5行第3列",
+    "firstChickReason": "颜色区域 4 只占 1 格",
+    "colorRegions": [
+      [
+        3,
+        0,
+        1,
+        6,
+        0,
+        6,
+        6
+      ],
+      [
+        6,
+        3,
+        3,
+        1,
+        0,
+        1,
+        5
+      ],
+      [
+        6,
+        1,
+        5,
+        5,
+        1,
+        2,
+        1
+      ],
+      [
+        3,
+        3,
+        2,
+        6,
+        3,
+        0,
+        6
+      ],
+      [
+        1,
+        1,
+        4,
+        1,
+        3,
+        0,
+        5
+      ],
+      [
+        5,
+        2,
+        0,
+        2,
+        5,
+        0,
+        5
+      ],
+      [
+        5,
+        5,
+        3,
+        3,
+        0,
+        6,
+        6
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 2,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 6,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 3,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 36,
+    "size": 7,
+    "highestTechnique": 6,
+    "highestTechniqueName": "区域夹逼",
+    "firstBreakthroughTechnique": 6,
+    "firstBreakthroughTechniqueName": "区域夹逼",
+    "firstBreakthroughAction": "排除 第1行第4列、第3行第4列",
+    "firstBreakthroughReason": "颜色 1 的候选格都在第4列，该列其他颜色可排除",
+    "firstChickTechnique": 2,
+    "firstChickTechniqueName": "唯一空位",
+    "firstChickAction": "填入 第6行第5列",
+    "firstChickReason": "颜色区域 5 只剩 1 个可放格",
+    "colorRegions": [
+      [
+        4,
+        0,
+        4,
+        0,
+        4,
+        4,
+        4
+      ],
+      [
+        6,
+        6,
+        4,
+        1,
+        4,
+        4,
+        2
+      ],
+      [
+        2,
+        2,
+        6,
+        5,
+        3,
+        2,
+        2
+      ],
+      [
+        0,
+        4,
+        4,
+        1,
+        6,
+        3,
+        2
+      ],
+      [
+        2,
+        4,
+        4,
+        1,
+        0,
+        6,
+        6
+      ],
+      [
+        2,
+        3,
+        6,
+        1,
+        5,
+        0,
+        6
+      ],
+      [
+        0,
+        2,
+        6,
+        1,
+        3,
+        4,
+        6
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 2,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 6,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 3,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 37,
+    "size": 7,
+    "highestTechnique": 6,
+    "highestTechniqueName": "区域夹逼",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第5行第4列",
+    "firstBreakthroughReason": "颜色区域 4 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第5行第4列",
+    "firstChickReason": "颜色区域 4 只占 1 格",
+    "colorRegions": [
+      [
+        0,
+        3,
+        3,
+        5,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        6,
+        2,
+        1,
+        2,
+        1,
+        3
+      ],
+      [
+        1,
+        2,
+        2,
+        6,
+        2,
+        6,
+        0
+      ],
+      [
+        1,
+        3,
+        1,
+        2,
+        3,
+        2,
+        6
+      ],
+      [
+        5,
+        3,
+        1,
+        4,
+        1,
+        5,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        0,
+        0,
+        3,
+        5
+      ],
+      [
+        2,
+        1,
+        6,
+        6,
+        2,
+        0,
+        2
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 6,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 1,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 5,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 4,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 38,
+    "size": 7,
+    "highestTechnique": 6,
+    "highestTechniqueName": "区域夹逼",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第5行第6列",
+    "firstBreakthroughReason": "颜色区域 4 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第5行第6列",
+    "firstChickReason": "颜色区域 4 只占 1 格",
+    "colorRegions": [
+      [
+        6,
+        3,
+        0,
+        1,
+        2,
+        1,
+        5
+      ],
+      [
+        6,
+        3,
+        5,
+        3,
+        1,
+        0,
+        3
+      ],
+      [
+        2,
+        2,
+        6,
+        3,
+        3,
+        2,
+        6
+      ],
+      [
+        6,
+        5,
+        6,
+        3,
+        3,
+        2,
+        1
+      ],
+      [
+        6,
+        2,
+        6,
+        6,
+        3,
+        4,
+        6
+      ],
+      [
+        6,
+        5,
+        3,
+        1,
+        2,
+        1,
+        1
+      ],
+      [
+        3,
+        1,
+        1,
+        3,
+        1,
+        6,
+        6
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 3,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 4,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 6,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 39,
+    "size": 7,
+    "highestTechnique": 6,
+    "highestTechniqueName": "区域夹逼",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第5行第5列",
+    "firstBreakthroughReason": "颜色区域 4 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第5行第5列",
+    "firstChickReason": "颜色区域 4 只占 1 格",
+    "colorRegions": [
+      [
+        0,
+        1,
+        1,
+        1,
+        3,
+        0,
+        0
+      ],
+      [
+        3,
+        6,
+        1,
+        3,
+        5,
+        6,
+        1
+      ],
+      [
+        3,
+        5,
+        5,
+        2,
+        5,
+        3,
+        3
+      ],
+      [
+        3,
+        3,
+        0,
+        2,
+        3,
+        6,
+        6
+      ],
+      [
+        2,
+        5,
+        0,
+        2,
+        4,
+        5,
+        6
+      ],
+      [
+        1,
+        1,
+        5,
+        0,
+        2,
+        1,
+        1
+      ],
+      [
+        3,
+        1,
+        0,
+        0,
+        1,
+        6,
+        6
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 1,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 7,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 4,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 5,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 3,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 40,
+    "size": 7,
+    "highestTechnique": 6,
+    "highestTechniqueName": "区域夹逼",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第3行第3列",
+    "firstBreakthroughReason": "颜色区域 2 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第3行第3列",
+    "firstChickReason": "颜色区域 2 只占 1 格",
+    "colorRegions": [
+      [
+        3,
+        0,
+        3,
+        3,
+        3,
+        1,
+        3
+      ],
+      [
+        3,
+        0,
+        4,
+        4,
+        3,
+        1,
+        1
+      ],
+      [
+        3,
+        5,
+        2,
+        0,
+        5,
+        3,
+        5
+      ],
+      [
+        0,
+        5,
+        1,
+        6,
+        3,
+        3,
+        3
+      ],
+      [
+        6,
+        1,
+        1,
+        3,
+        0,
+        1,
+        4
+      ],
+      [
+        1,
+        3,
+        6,
+        5,
+        1,
+        6,
+        5
+      ],
+      [
+        6,
+        3,
+        1,
+        0,
+        5,
+        6,
+        0
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 2,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 5,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 4,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 1,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 41,
+    "size": 7,
+    "highestTechnique": 7,
+    "highestTechniqueName": "多区域联合排除",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第2行第4列",
+    "firstBreakthroughReason": "颜色区域 3 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第2行第4列",
+    "firstChickReason": "颜色区域 3 只占 1 格",
+    "colorRegions": [
+      [
+        5,
+        0,
+        5,
+        2,
+        1,
+        2,
+        5
+      ],
+      [
+        0,
+        6,
+        4,
+        3,
+        5,
+        6,
+        2
+      ],
+      [
+        6,
+        2,
+        0,
+        2,
+        0,
+        4,
+        2
+      ],
+      [
+        6,
+        4,
+        0,
+        6,
+        1,
+        0,
+        5
+      ],
+      [
+        4,
+        2,
+        2,
+        2,
+        5,
+        5,
+        0
+      ],
+      [
+        0,
+        6,
+        0,
+        4,
+        5,
+        5,
+        6
+      ],
+      [
+        2,
+        6,
+        6,
+        1,
+        4,
+        2,
+        2
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 2,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "region": 3
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 5,
+        "region": 1
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 6,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 42,
+    "size": 7,
+    "highestTechnique": 7,
+    "highestTechniqueName": "多区域联合排除",
+    "firstBreakthroughTechnique": 7,
+    "firstBreakthroughTechniqueName": "多区域联合排除",
+    "firstBreakthroughAction": "排除 第1行第2列、第2行第2列、第3行第2列、第4行第2列、第6行第2列、第1行第5列、第3行第5列、第5行第5列、第6行第5列、第7行第5列",
+    "firstBreakthroughReason": "颜色 1 和 6 的候选格只共享两列，其他颜色不能用这两列",
+    "firstChickTechnique": 2,
+    "firstChickTechniqueName": "唯一空位",
+    "firstChickAction": "填入 第5行第4列",
+    "firstChickReason": "颜色区域 4 只剩 1 个可放格",
+    "colorRegions": [
+      [
+        0,
+        3,
+        5,
+        5,
+        0,
+        2,
+        2
+      ],
+      [
+        2,
+        0,
+        2,
+        5,
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        3,
+        2,
+        3,
+        2,
+        2,
+        2
+      ],
+      [
+        5,
+        3,
+        3,
+        5,
+        6,
+        3,
+        3
+      ],
+      [
+        3,
+        1,
+        5,
+        4,
+        3,
+        5,
+        5
+      ],
+      [
+        3,
+        5,
+        2,
+        2,
+        5,
+        3,
+        5
+      ],
+      [
+        2,
+        6,
+        0,
+        3,
+        4,
+        5,
+        5
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 1,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 6,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 4,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 2,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 43,
+    "size": 7,
+    "highestTechnique": 7,
+    "highestTechniqueName": "多区域联合排除",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第1行第1列",
+    "firstBreakthroughReason": "颜色区域 0 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第1行第1列",
+    "firstChickReason": "颜色区域 0 只占 1 格",
+    "colorRegions": [
+      [
+        0,
+        4,
+        4,
+        6,
+        1,
+        2,
+        2
+      ],
+      [
+        5,
+        3,
+        3,
+        3,
+        1,
+        3,
+        1
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        4,
+        3,
+        4
+      ],
+      [
+        3,
+        6,
+        2,
+        3,
+        6,
+        6,
+        2
+      ],
+      [
+        6,
+        4,
+        4,
+        4,
+        1,
+        6,
+        4
+      ],
+      [
+        1,
+        3,
+        5,
+        1,
+        3,
+        3,
+        1
+      ],
+      [
+        3,
+        1,
+        4,
+        6,
+        6,
+        6,
+        6
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 1,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 5,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 2,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 4,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 3,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 44,
+    "size": 7,
+    "highestTechnique": 7,
+    "highestTechniqueName": "多区域联合排除",
+    "firstBreakthroughTechnique": 7,
+    "firstBreakthroughTechniqueName": "多区域联合排除",
+    "firstBreakthroughAction": "排除 第1行第3列、第2行第3列、第4行第3列、第5行第3列、第3行第6列、第4行第6列、第6行第6列、第7行第6列",
+    "firstBreakthroughReason": "颜色 1 和 2 的候选格只共享两列，其他颜色不能用这两列",
+    "firstChickTechnique": 2,
+    "firstChickTechniqueName": "唯一空位",
+    "firstChickAction": "填入 第7行第2列",
+    "firstChickReason": "颜色区域 6 只剩 1 个可放格",
+    "colorRegions": [
+      [
+        4,
+        5,
+        5,
+        0,
+        5,
+        2,
+        0
+      ],
+      [
+        0,
+        5,
+        6,
+        5,
+        0,
+        1,
+        5
+      ],
+      [
+        4,
+        5,
+        2,
+        0,
+        4,
+        5,
+        4
+      ],
+      [
+        3,
+        3,
+        5,
+        4,
+        4,
+        3,
+        0
+      ],
+      [
+        4,
+        0,
+        3,
+        3,
+        4,
+        2,
+        3
+      ],
+      [
+        0,
+        5,
+        1,
+        0,
+        4,
+        5,
+        5
+      ],
+      [
+        0,
+        6,
+        2,
+        3,
+        0,
+        5,
+        3
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 4,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 3,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 5,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 7,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 2,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 45,
+    "size": 7,
+    "highestTechnique": 7,
+    "highestTechniqueName": "多区域联合排除",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第4行第3列",
+    "firstBreakthroughReason": "颜色区域 3 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第4行第3列",
+    "firstChickReason": "颜色区域 3 只占 1 格",
+    "colorRegions": [
+      [
+        0,
+        2,
+        1,
+        2,
+        2,
+        5,
+        2
+      ],
+      [
+        6,
+        1,
+        4,
+        1,
+        6,
+        5,
+        1
+      ],
+      [
+        2,
+        2,
+        6,
+        1,
+        6,
+        2,
+        0
+      ],
+      [
+        4,
+        4,
+        3,
+        1,
+        4,
+        4,
+        6
+      ],
+      [
+        0,
+        4,
+        6,
+        2,
+        4,
+        6,
+        1
+      ],
+      [
+        1,
+        5,
+        6,
+        0,
+        2,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        1,
+        5,
+        2,
+        2,
+        6
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 1,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 6,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 5,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 7,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 46,
+    "size": 7,
+    "highestTechnique": 7,
+    "highestTechniqueName": "多区域联合排除",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第2行第2列",
+    "firstBreakthroughReason": "颜色区域 1 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第2行第2列",
+    "firstChickReason": "颜色区域 1 只占 1 格",
+    "colorRegions": [
+      [
+        6,
+        5,
+        3,
+        3,
+        5,
+        3,
+        0
+      ],
+      [
+        5,
+        1,
+        2,
+        4,
+        2,
+        6,
+        5
+      ],
+      [
+        2,
+        0,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      [
+        3,
+        3,
+        4,
+        2,
+        5,
+        3,
+        5
+      ],
+      [
+        2,
+        2,
+        0,
+        4,
+        2,
+        4,
+        3
+      ],
+      [
+        3,
+        6,
+        5,
+        3,
+        5,
+        0,
+        4
+      ],
+      [
+        3,
+        6,
+        4,
+        5,
+        6,
+        2,
+        0
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 7,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 4,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 6,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 3,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 5,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 47,
+    "size": 7,
+    "highestTechnique": 7,
+    "highestTechniqueName": "多区域联合排除",
+    "firstBreakthroughTechnique": 7,
+    "firstBreakthroughTechniqueName": "多区域联合排除",
+    "firstBreakthroughAction": "排除 第2行第1列、第4行第1列、第1行第5列、第2行第5列、第3行第5列、第4行第5列、第7行第5列",
+    "firstBreakthroughReason": "颜色 0 和 5 的候选格只共享两列，其他颜色不能用这两列",
+    "firstChickTechnique": 2,
+    "firstChickTechniqueName": "唯一空位",
+    "firstChickAction": "填入 第7行第3列",
+    "firstChickReason": "颜色区域 6 只剩 1 个可放格",
+    "colorRegions": [
+      [
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        6,
+        3,
+        4,
+        1,
+        2,
+        1,
+        3
+      ],
+      [
+        5,
+        3,
+        3,
+        2,
+        6,
+        3,
+        1
+      ],
+      [
+        6,
+        3,
+        4,
+        1,
+        4,
+        3,
+        1
+      ],
+      [
+        0,
+        2,
+        2,
+        1,
+        0,
+        3,
+        4
+      ],
+      [
+        5,
+        4,
+        1,
+        2,
+        5,
+        3,
+        3
+      ],
+      [
+        5,
+        2,
+        6,
+        4,
+        6,
+        2,
+        2
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 1,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 6,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 4,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 2,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 48,
+    "size": 7,
+    "highestTechnique": 7,
+    "highestTechniqueName": "多区域联合排除",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第1行第2列",
+    "firstBreakthroughReason": "颜色区域 0 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第1行第2列",
+    "firstChickReason": "颜色区域 0 只占 1 格",
+    "colorRegions": [
+      [
+        2,
+        0,
+        3,
+        3,
+        6,
+        4,
+        5
+      ],
+      [
+        2,
+        3,
+        3,
+        1,
+        4,
+        4,
+        5
+      ],
+      [
+        5,
+        6,
+        3,
+        1,
+        6,
+        2,
+        6
+      ],
+      [
+        3,
+        3,
+        6,
+        4,
+        3,
+        1,
+        4
+      ],
+      [
+        5,
+        2,
+        1,
+        5,
+        1,
+        4,
+        4
+      ],
+      [
+        6,
+        3,
+        1,
+        4,
+        5,
+        4,
+        6
+      ],
+      [
+        5,
+        6,
+        6,
+        1,
+        3,
+        5,
+        6
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 2,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 4,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 6,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 1,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 7,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 5,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "region": 6
+      }
+    ]
+  },
+  {
+    "levelNo": 49,
+    "size": 7,
+    "highestTechnique": 7,
+    "highestTechniqueName": "多区域联合排除",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第6行第6列",
+    "firstBreakthroughReason": "颜色区域 1 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第6行第6列",
+    "firstChickReason": "颜色区域 1 只占 1 格",
+    "colorRegions": [
+      [
+        5,
+        3,
+        0,
+        0,
+        0,
+        5,
+        3
+      ],
+      [
+        3,
+        4,
+        6,
+        5,
+        2,
+        6,
+        3
+      ],
+      [
+        0,
+        6,
+        0,
+        2,
+        0,
+        4,
+        6
+      ],
+      [
+        3,
+        0,
+        0,
+        2,
+        3,
+        4,
+        5
+      ],
+      [
+        5,
+        3,
+        0,
+        0,
+        3,
+        4,
+        3
+      ],
+      [
+        5,
+        3,
+        5,
+        5,
+        3,
+        1,
+        2
+      ],
+      [
+        6,
+        3,
+        3,
+        0,
+        2,
+        2,
+        6
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 5,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 2,
+        "region": 4
+      },
+      {
+        "row": 3,
+        "col": 7,
+        "region": 6
+      },
+      {
+        "row": 4,
+        "col": 4,
+        "region": 2
+      },
+      {
+        "row": 5,
+        "col": 1,
+        "region": 5
+      },
+      {
+        "row": 6,
+        "col": 6,
+        "region": 1
+      },
+      {
+        "row": 7,
+        "col": 3,
+        "region": 3
+      }
+    ]
+  },
+  {
+    "levelNo": 50,
+    "size": 7,
+    "highestTechnique": 7,
+    "highestTechniqueName": "多区域联合排除",
+    "firstBreakthroughTechnique": 1,
+    "firstBreakthroughTechniqueName": "唯一颜色格",
+    "firstBreakthroughAction": "填入 第7行第6列",
+    "firstBreakthroughReason": "颜色区域 6 只占 1 格",
+    "firstChickTechnique": 1,
+    "firstChickTechniqueName": "唯一颜色格",
+    "firstChickAction": "填入 第7行第6列",
+    "firstChickReason": "颜色区域 6 只占 1 格",
+    "colorRegions": [
+      [
+        0,
+        2,
+        5,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        1,
+        3,
+        0,
+        4,
+        2,
+        2,
+        1
+      ],
+      [
+        2,
+        0,
+        5,
+        2,
+        0,
+        5,
+        0
+      ],
+      [
+        2,
+        5,
+        3,
+        5,
+        3,
+        1,
+        5
+      ],
+      [
+        2,
+        2,
+        4,
+        3,
+        4,
+        5,
+        2
+      ],
+      [
+        2,
+        5,
+        5,
+        0,
+        4,
+        2,
+        0
+      ],
+      [
+        5,
+        3,
+        3,
+        3,
+        3,
+        6,
+        0
+      ]
+    ],
+    "chickPositions": [
+      {
+        "row": 1,
+        "col": 4,
+        "region": 0
+      },
+      {
+        "row": 2,
+        "col": 7,
+        "region": 1
+      },
+      {
+        "row": 3,
+        "col": 1,
+        "region": 2
+      },
+      {
+        "row": 4,
+        "col": 3,
+        "region": 3
+      },
+      {
+        "row": 5,
+        "col": 5,
+        "region": 4
+      },
+      {
+        "row": 6,
+        "col": 2,
+        "region": 5
+      },
+      {
+        "row": 7,
+        "col": 6,
+        "region": 6
+      }
+    ]
+  }
+]
